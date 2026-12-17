@@ -1,0 +1,25 @@
+@keyframes brand-marquee-left {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .brand-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: brand-marquee-left 22s linear infinite;
+    }
+
+    .brand-marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .brand-marquee-track {
+        animation: none;
+      }
+    }
